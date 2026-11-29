@@ -45,11 +45,11 @@ Client.prototype._registerFramenavigatedHandler = function () {
       this.emit("disconnected", "LOGOUT");
       try {
         await this.authStrategy.logout();
-      } catch (e) {}
+      } catch (e) { }
       try {
         await this.authStrategy.beforeBrowserInitialized();
         await this.authStrategy.afterBrowserInitialized();
-      } catch (e) {}
+      } catch (e) { }
       this.lastLoggedOut = false;
     }
 
@@ -140,6 +140,7 @@ client.on("message", async (msg) => {
     if (!msg.from || msg.from.endsWith("@g.us") || msg.author || msg.from.includes("@broadcast") || msg.from.includes("@newsletter")) return;
 
     const texto = msg.body ? msg.body.trim().toLowerCase() : "";
+    if (!texto) return;
 
     // Função de digitação segura (sem quebrar se a API do WhatsApp Web oscilar)
     const typing = async () => {
@@ -157,9 +158,9 @@ client.on("message", async (msg) => {
     };
 
     // =====================================
-    // MENSAGEM INICIAL
+    // 1. MENSAGEM INICIAL / MENU
     // =====================================
-    if (/^(menu|oi|olá|ola|bom dia|boa tarde|boa noite)$/i.test(texto)) {
+    if (/^(menu|oi|olá|ola|bom dia|boa tarde|boa noite|inicio|início|começar)$/i.test(texto)) {
 
       await typing();
 
@@ -171,7 +172,7 @@ client.on("message", async (msg) => {
       else saudacao = "Boa noite";
 
       const mensagemBoasVindas =
-        `*${saudacao}!* 👋 Seja bem-vindo à *DeepDevs*.
+`*${saudacao}!* 👋 Seja bem-vindo à *DeepDevs*.
 
 Somos especializados em soluções digitais completas para impulsionar seu negócio e presença online.
 
@@ -181,21 +182,167 @@ Como podemos ajudar você hoje?
 📌 *Nossos Serviços:*
 ━━━━━━━━━━━━━━━━━━━━━
 
-🌐 *1 - Desenvolvimento de Sites*
-Sites modernos, de alta performance, responsivos e otimizados para converter visitantes em clientes.
-
-🤖 *2 - Chatbots & Automações*
-Atenda seus clientes 24 horas por dia, 7 dias por semana no WhatsApp, sem perder nenhuma oportunidade.
-
-☁️ *3 - Hospedagem & Infraestrutura*
-Hospedamos e cuidamos de toda a estabilidade técnica dos seus projetos para você focar no seu negócio.
+🌐 *1* - Desenvolvimento de Sites
+🤖 *2* - Chatbots & Automações
+☁️ *3* - Hospedagem & Infraestrutura
 
 ━━━━━━━━━━━━━━━━━━━━━
+👉 *Digite 1, 2 ou 3* para ver detalhes, termos e valores de cada serviço.
+
 🌐 *Acesse nosso site oficial:*
-https://deepdevs.site
-━━━━━━━━━━━━━━━━━━━━━`;
+https://deepdevs-organization.github.io/deepdevs-org-contact/`;
 
       await client.sendMessage(msg.from, mensagemBoasVindas);
+
+    }
+
+    // =====================================
+    // 2. OPÇÃO 1 - DESENVOLVIMENTO DE SITES
+    // =====================================
+    else if (/^(1|opcao 1|opção 1|site|sites|desenvolvimento de sites|desenvolvimento)$/i.test(texto)) {
+
+      await typing();
+
+      const respostaSites =
+`🌐 *Desenvolvimento de Sites — DeepDevs*
+
+*Termos e Valores:*
+• O investimento para criação de um site varia de acordo com o escopo, tamanho e funcionalidades do projeto.
+• Em geral, os valores médios ficam entre *R$ 750 e R$ 2.000*.
+• O valor pode ser discutido e ajustado conforme o que você precisa:
+  - *Planos mais baixos:* Ideais para Landing Pages de alta conversão, sites one-page, portfólios e páginas institucionais enxutas (ótimo custo-benefício e entrega rápida).
+  - *Planos mais altos:* Indicados para portais corporativos complexos, lojas virtuais (e-commerce), blogs com painel administrativo e plataformas web personalizadas com banco de dados.
+
+*O que está incluso:*
+✅ Layout moderno, exclusivo e profissional
+✅ 100% responsivo (otimizado para celular, tablet e computador)
+✅ Alta performance e carregamento rápido
+✅ Botão e integração direta com WhatsApp
+✅ Otimização inicial para o Google (SEO)
+
+━━━━━━━━━━━━━━━━━━━━━
+Deseja falar com um membro da DeepDevs?
+*(Responda com Sim ou Não)*`;
+
+      await client.sendMessage(msg.from, respostaSites);
+
+    }
+
+    // =====================================
+    // 3. OPÇÃO 2 - CHATBOTS & AUTOMAÇÕES
+    // =====================================
+    else if (/^(2|opcao 2|opção 2|chatbot|chatbots|automação|automacao|automações|automacoes|bot|robô|robo)$/i.test(texto)) {
+
+      await typing();
+
+      const respostaChatbots =
+`🤖 *Chatbots & Automações — DeepDevs*
+
+*Termos e Valores:*
+• O valor de implementação depende do volume de mensagens, complexidade dos fluxos e integrações desejadas.
+• Geralmente, os valores variam entre *R$ 350 e R$ 2.000*:
+  - *Planos mais baixos:* Bots de triagem no WhatsApp, respostas automáticas para dúvidas frequentes (FAQ), menus interativos e direcionamento de chamados (ótimo para não deixar nenhum cliente esperando).
+  - *Planos mais altos:* Automações avançadas com Inteligência Artificial, integração com bancos de dados, disparo de notificações/lembretes automáticos e conexão com sistemas internos ou CRM.
+
+*O que está incluso:*
+✅ Atendimento automático 24 horas por dia, 7 dias por semana
+✅ Sem filas de espera para os seus clientes
+✅ Economia de tempo da sua equipe
+✅ Configuração estável e personalizada para o seu negócio
+
+━━━━━━━━━━━━━━━━━━━━━
+Deseja falar com um membro da DeepDevs?
+*(Responda com Sim ou Não)*`;
+
+      await client.sendMessage(msg.from, respostaChatbots);
+
+    }
+
+    // =====================================
+    // 4. OPÇÃO 3 - HOSPEDAGEM & INFRAESTRUTURA
+    // =====================================
+    else if (/^(3|opcao 3|opção 3|hospedagem|hospedagens|infra|infraestrutura|servidor|servidores)$/i.test(texto)) {
+
+      await typing();
+
+      const respostaHospedagem =
+`☁️ *Hospedagem & Infraestrutura — DeepDevs*
+
+*Termos e Valores:*
+• Os custos de hospedagem variam conforme o consumo de tráfego, armazenamento e capacidade de processamento necessária.
+• Trabalhamos com opções flexíveis:
+  - *Planos mais baixos:* A partir de *R$ 30 a R$ 60/mês* (hospedagem eficiente e econômica para sites institucionais, blogs e páginas de apresentação).
+  - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês* (servidores cloud dedicados, VPS de alta performance, bancos de dados escaláveis e suporte prioritário para sistemas robustos ou grande tráfego).
+
+*O que está incluso:*
+✅ Certificados de segurança SSL gratuitos
+✅ Monitoramento contínuo de estabilidade e alta disponibilidade
+✅ Backups periódicos de segurança
+✅ Suporte técnico especializado da equipe DeepDevs
+
+━━━━━━━━━━━━━━━━━━━━━
+Deseja falar com um membro da DeepDevs?
+*(Responda com Sim ou Não)*`;
+
+      await client.sendMessage(msg.from, respostaHospedagem);
+
+    }
+
+    // =====================================
+    // 5. RESPOSTA À PERGUNTA (SIM / NÃO)
+    // =====================================
+    else if (/^(sim|s|quero|desejo|com certeza|claro|por favor|pode ser|falar)$/i.test(texto)) {
+
+      await typing();
+
+      const respostaSim =
+`🚀 *Excelente!*
+
+Já registramos sua solicitação. Um membro da equipe *DeepDevs* entrará em contato diretamente por aqui em instantes para entender seu projeto, tirar dúvidas e alinhar uma proposta sob medida!
+
+Enquanto isso, você também pode conhecer nossos projetos em:
+🌐 https://deepdevs-organization.github.io/deepdevs-org-contact/
+
+Aguarde um momento, logo retornamos! 👋`;
+
+      await client.sendMessage(msg.from, respostaSim);
+
+    }
+
+    else if (/^(não|nao|n|agora não|agora nao|depois|nenhum)$/i.test(texto)) {
+
+      await typing();
+
+      const respostaNao =
+`Tudo bem! 😊
+
+Caso tenha qualquer dúvida futura ou queira conhecer mais detalhes, basta digitar *menu* a qualquer momento por aqui.
+
+A *DeepDevs* agradece seu contato e estamos à disposição! Tenha um ótimo dia! 👋`;
+
+      await client.sendMessage(msg.from, respostaNao);
+
+    }
+
+    // =====================================
+    // 6. MENSAGEM PADRÃO / GUIA DO MENU
+    // =====================================
+    else {
+
+      await typing();
+
+      const respostaPadrao =
+`Olá! Não consegui identificar a opção digitada. 🤔
+
+Por favor, escolha uma das opções abaixo digitando o número correspondente:
+
+🌐 *1* - Desenvolvimento de Sites
+🤖 *2* - Chatbots & Automações
+☁️ *3* - Hospedagem & Infraestrutura
+
+Ou digite *menu* para ver a apresentação completa.`;
+
+      await client.sendMessage(msg.from, respostaPadrao);
 
     }
 

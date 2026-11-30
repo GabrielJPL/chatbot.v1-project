@@ -172,7 +172,7 @@ client.on("message", async (msg) => {
       else saudacao = "Boa noite";
 
       const mensagemBoasVindas =
-`*${saudacao}!* 👋 Seja bem-vindo à *DeepDevs*.
+        `*${saudacao}!* 👋 Seja bem-vindo à *DeepDevs*.
 
 Somos especializados em soluções digitais completas para impulsionar seu negócio e presença online.
 
@@ -204,7 +204,7 @@ https://deepdevs-organization.github.io/deepdevs-org-contact/`;
       await typing();
 
       const respostaSites =
-`🌐 *Desenvolvimento de Sites — DeepDevs*
+        `🌐 *Desenvolvimento de Sites — DeepDevs*
 
 *Termos e Valores:*
 • O investimento para criação de um site varia de acordo com o escopo, tamanho e funcionalidades do projeto.
@@ -236,7 +236,7 @@ Deseja falar com um membro da DeepDevs?
       await typing();
 
       const respostaChatbots =
-`🤖 *Chatbots & Automações — DeepDevs*
+        `🤖 *Chatbots & Automações — DeepDevs*
 
 *Termos e Valores:*
 • O valor de implementação depende do volume de mensagens, complexidade dos fluxos e integrações desejadas.
@@ -266,7 +266,7 @@ Deseja falar com um membro da DeepDevs?
       await typing();
 
       const respostaHospedagem =
-`☁️ *Hospedagem & Infraestrutura — DeepDevs*
+        `☁️ *Hospedagem & Infraestrutura — DeepDevs*
 
 *Termos e Valores:*
 • Os custos de hospedagem variam conforme o consumo de tráfego, armazenamento e capacidade de processamento necessária.
@@ -296,7 +296,7 @@ Deseja falar com um membro da DeepDevs?
       await typing();
 
       const respostaSim =
-`🚀 *Excelente!*
+        `🚀 *Excelente!*
 
 Já registramos sua solicitação. Um membro da equipe *DeepDevs* entrará em contato diretamente por aqui em instantes para entender seu projeto, tirar dúvidas e alinhar uma proposta sob medida!
 
@@ -314,7 +314,7 @@ Aguarde um momento, logo retornamos! 👋`;
       await typing();
 
       const respostaNao =
-`Tudo bem! 😊
+        `Tudo bem! 😊
 
 Caso tenha qualquer dúvida futura ou queira conhecer mais detalhes, basta digitar *menu* a qualquer momento por aqui.
 
@@ -332,7 +332,7 @@ A *DeepDevs* agradece seu contato e estamos à disposição! Tenha um ótimo dia
       await typing();
 
       const respostaPadrao =
-`Olá! Não consegui identificar a opção digitada. 🤔
+        `Olá! Não consegui identificar a opção digitada. 🤔
 
 Por favor, escolha uma das opções abaixo digitando o número correspondente:
 

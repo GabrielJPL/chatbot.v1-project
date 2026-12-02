@@ -214,8 +214,8 @@ https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/`;
 -  O custo de um site pode variar de acordo com o que o cliente deseja
 - *O valor pode ser discutido e ajustado conforme o que você precisa:*
 
-- *Planos mais baixos:* Indicados para divulgações, apresentações e funcionalidade simples
-- *Planos mais altos:* Indicados para maior aproveitamento
+  - *Planos mais baixos:* Indicados para divulgações, apresentações e funcionalidade simples
+  - *Planos mais altos:* Indicados para maior aproveitamento
 
 *O que está incluso:*
 ✅ Customização do cliente
@@ -242,12 +242,12 @@ Deseja falar com um membro da DeepDevs?
         `🤖 *Chatbots — DeepDevs*
 
 *Valores:*
-• De *R$ 350 e 550*:
+• De *R$ 350 e R$ 550*:
 
 -  O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência
 - *O valor pode ser discutido e ajustado conforme o que você precisa:*
 
-- *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
+  - *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
 
 *O que está incluso:*
 ✅ Atendimento automático 24 horas por dia, 7 dias por semana

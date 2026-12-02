@@ -207,18 +207,17 @@ https://deepdevs-organization.github.io/deepdevs-org-contact/`;
         `🌐 *Desenvolvimento de Sites — DeepDevs*
 
 *Termos e Valores:*
-• O investimento para criação de um site varia de acordo com o escopo, tamanho e funcionalidades do projeto.
+• O custo de um site pode variar de acordo com o que o cliente deseja.
 • Em geral, os valores médios ficam entre *R$ 750 e R$ 2.000*.
 • O valor pode ser discutido e ajustado conforme o que você precisa:
-  - *Planos mais baixos:* Ideais para Landing Pages de alta conversão, sites one-page, portfólios e páginas institucionais enxutas (ótimo custo-benefício e entrega rápida).
-  - *Planos mais altos:* Indicados para portais corporativos complexos, lojas virtuais (e-commerce), blogs com painel administrativo e plataformas web personalizadas com banco de dados.
+  - *Planos mais baixos:* Indicados para divulgações,apresentações e funcionalidade simples.
+  - *Planos mais altos:* Indicados para maior aproveitamento de um site.
 
 *O que está incluso:*
-✅ Layout moderno, exclusivo e profissional
-✅ 100% responsivo (otimizado para celular, tablet e computador)
-✅ Alta performance e carregamento rápido
-✅ Botão e integração direta com WhatsApp
-✅ Otimização inicial para o Google (SEO)
+✅ Customização do cliente
+✅ 100% compatível com celular e tablets
+✅ Otimização
+✅ Redes integradas (decisão do cliente)
 
 ━━━━━━━━━━━━━━━━━━━━━
 Deseja falar com um membro da DeepDevs?
@@ -236,20 +235,20 @@ Deseja falar com um membro da DeepDevs?
       await typing();
 
       const respostaChatbots =
-        `🤖 *Chatbots & Automações — DeepDevs*
+        `🤖 *Chatbots — DeepDevs*
 
 *Termos e Valores:*
-• O valor de implementação depende do volume de mensagens, complexidade dos fluxos e integrações desejadas.
-• Geralmente, os valores variam entre *R$ 350 e R$ 2.000*:
-  - *Planos mais baixos:* Bots de triagem no WhatsApp, respostas automáticas para dúvidas frequentes (FAQ), menus interativos e direcionamento de chamados (ótimo para não deixar nenhum cliente esperando).
-  - *Planos mais altos:* Automações avançadas com Inteligência Artificial, integração com bancos de dados, disparo de notificações/lembretes automáticos e conexão com sistemas internos ou CRM.
+• O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência.
+• Geralmente, os valores variam entre *R$ 350 e 550*:
+  - *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
 
 *O que está incluso:*
 ✅ Atendimento automático 24 horas por dia, 7 dias por semana
 ✅ Sem filas de espera para os seus clientes
 ✅ Economia de tempo da sua equipe
 ✅ Configuração estável e personalizada para o seu negócio
-
+━━━━━━━━━━━━━━━━━━━━━
+O número utilizado pelos bots tem que ser fornecido pelo cliente!!
 ━━━━━━━━━━━━━━━━━━━━━
 Deseja falar com um membro da DeepDevs?
 *(Responda com Sim ou Não)*`;
@@ -275,11 +274,12 @@ Deseja falar com um membro da DeepDevs?
   - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês* (servidores cloud dedicados, VPS de alta performance, bancos de dados escaláveis e suporte prioritário para sistemas robustos ou grande tráfego).
 
 *O que está incluso:*
-✅ Certificados de segurança SSL gratuitos
+✅ Certificados de segurança 
 ✅ Monitoramento contínuo de estabilidade e alta disponibilidade
 ✅ Backups periódicos de segurança
 ✅ Suporte técnico especializado da equipe DeepDevs
-
+━━━━━━━━━━━━━━━━━━━━━
+Domínio do site deve estar no nome do cliente
 ━━━━━━━━━━━━━━━━━━━━━
 Deseja falar com um membro da DeepDevs?
 *(Responda com Sim ou Não)*`;

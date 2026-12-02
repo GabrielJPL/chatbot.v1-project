@@ -209,7 +209,9 @@ https://deepdevs-organization.github.io/deepdevs-org-contact/`;
 *Termos e Valores:*
 • O custo de um site pode variar de acordo com o que o cliente deseja.
 • Em geral, os valores médios ficam entre *R$ 750 e R$ 2.000*.
+
 • O valor pode ser discutido e ajustado conforme o que você precisa:
+
   - *Planos mais baixos:* Indicados para divulgações,apresentações e funcionalidade simples.
   - *Planos mais altos:* Indicados para maior aproveitamento de um site.
 
@@ -239,7 +241,8 @@ Deseja falar com um membro da DeepDevs?
 
 *Termos e Valores:*
 • O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência.
-• Geralmente, os valores variam entre *R$ 350 e 550*:
+• Os valores variam entre *R$ 350 e 550*:
+
   - *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
 
 *O que está incluso:*
@@ -270,8 +273,9 @@ Deseja falar com um membro da DeepDevs?
 *Termos e Valores:*
 • Os custos de hospedagem variam conforme o consumo de tráfego, armazenamento e capacidade de processamento necessária.
 • Trabalhamos com opções flexíveis:
-  - *Planos mais baixos:* A partir de *R$ 30 a R$ 60/mês* (hospedagem eficiente e econômica para sites institucionais, blogs e páginas de apresentação).
-  - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês* (servidores cloud dedicados, VPS de alta performance, bancos de dados escaláveis e suporte prioritário para sistemas robustos ou grande tráfego).
+
+  - *Planos mais baixos:* A partir de *R$ 30 a R$ 60/mês*.
+  - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês*.
 
 *O que está incluso:*
 ✅ Certificados de segurança 

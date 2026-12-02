@@ -190,8 +190,9 @@ Como podemos ajudar você hoje?
 
 👉 *Digite 1, 2 ou 3* para ver detalhes, termos e valores de cada serviço.
 
-🌐 *Acesse nosso site oficial:*
-https://deepdevs-organization.github.io/deepdevs-org-contact/`;
+🌐 *Exemplos de nossos sites:*
+https://deepdevs-organization.github.io/deepdevs-org-contact/
+https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/`;
 
       await client.sendMessage(msg.from, mensagemBoasVindas);
 
@@ -205,14 +206,13 @@ https://deepdevs-organization.github.io/deepdevs-org-contact/`;
       await typing();
 
       const respostaSites =
-        `🌐 *Desenvolvimento de Sites — DeepDevs* 🌐
+        `🌐 *Desenvolvimento de Sites — DeepDevs*
 
 *Valores:*
 • De R$ 750 a R$ 2.000 
 
-- *O custo de um site pode variar de acordo com o que o cliente deseja*
-
-• O valor pode ser discutido e ajustado conforme o que você precisa:
+-  O custo de um site pode variar de acordo com o que o cliente deseja
+- *O valor pode ser discutido e ajustado conforme o que você precisa:*
 
 - *Planos mais baixos:* Indicados para divulgações, apresentações e funcionalidade simples
 - *Planos mais altos:* Indicados para maior aproveitamento
@@ -244,7 +244,8 @@ Deseja falar com um membro da DeepDevs?
 *Valores:*
 • De *R$ 350 e 550*:
 
-- O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência
+-  O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência
+- *O valor pode ser discutido e ajustado conforme o que você precisa:*
 
 - *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
 
@@ -279,14 +280,13 @@ Deseja falar com um membro da DeepDevs?
 • Os custos de hospedagem variam conforme o consumo de tráfego, armazenamento e capacidade de processamento necessária.
 • Trabalhamos com opções flexíveis:
 
-  - *Planos mais baixos:* A partir de *R$ 30 a R$ 60/mês*.
-  - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês*.
+  - *Planos mais baixos:* A partir de *R$ 49,99 a R$ 79,99/mês*.
+  - *Planos mais altos:* A partir de *R$ 129,99 a R$ 299,99/mês*.
 
 *O que está incluso:*
 ✅ Monitoramento contínuo de estabilidade e alta disponibilidade
-✅ Backups periódicos de segurança
 ✅ Suporte técnico especializado da equipe DeepDevs
-✅ Certificados de segurança 
+✅ Manutenção 
 
 ━━━━━━━━━━━━━━━━━━━━━
 Domínio do site deve estar no nome do cliente
@@ -312,7 +312,9 @@ Deseja falar com um membro da DeepDevs?
 Já registramos sua solicitação. Um membro da equipe *DeepDevs* entrará em contato diretamente por aqui em instantes para entender seu projeto, tirar dúvidas e alinhar uma proposta sob medida!
 
 Enquanto isso, você também pode conhecer nossos projetos em:
-🌐 https://deepdevs-organization.github.io/deepdevs-org-contact/
+🌐 *Exemplos de nossos sites:*
+https://deepdevs-organization.github.io/deepdevs-org-contact/
+https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/
 
 Aguarde um momento, logo retornamos! 👋`;
 
@@ -351,7 +353,13 @@ Por favor, escolha uma das opções abaixo digitando o número correspondente:
 🤖 *2* - Chatbots & Automações
 🛅 *3* - Hospedagem & Infraestrutura
 
-Ou digite *menu* para ver a apresentação completa.`;
+Ou digite *menu* para ver a apresentação completa.
+
+━━━━━━━━━━━━━━━━━━━━━
+
+🌐 *Exemplos de nossos sites:*
+https://deepdevs-organization.github.io/deepdevs-org-contact/
+https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/`;
 
       await client.sendMessage(msg.from, respostaPadrao);
 

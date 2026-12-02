@@ -191,7 +191,9 @@ Como podemos ajudar você hoje?
 👉 *Digite 1, 2 ou 3* para ver detalhes, termos e valores de cada serviço.
 
 🌐 *Exemplos de nossos sites:*
+━━━━━━━━━━━━━━━━━━━━━
 https://deepdevs-organization.github.io/deepdevs-org-contact/
+━━━━━━━━━━━━━━━━━━━━━
 https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/`;
 
       await client.sendMessage(msg.from, mensagemBoasVindas);
@@ -313,7 +315,9 @@ Já registramos sua solicitação. Um membro da equipe *DeepDevs* entrará em co
 
 Enquanto isso, você também pode conhecer nossos projetos em:
 🌐 *Exemplos de nossos sites:*
+━━━━━━━━━━━━━━━━━━━━━
 https://deepdevs-organization.github.io/deepdevs-org-contact/
+━━━━━━━━━━━━━━━━━━━━━
 https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/
 
 Aguarde um momento, logo retornamos! 👋`;
@@ -358,7 +362,9 @@ Ou digite *menu* para ver a apresentação completa.
 ━━━━━━━━━━━━━━━━━━━━━
 
 🌐 *Exemplos de nossos sites:*
+━━━━━━━━━━━━━━━━━━━━━
 https://deepdevs-organization.github.io/deepdevs-org-contact/
+━━━━━━━━━━━━━━━━━━━━━
 https://gabrieljpl.github.io/FrontEnd-Portifolio-Med/`;
 
       await client.sendMessage(msg.from, respostaPadrao);

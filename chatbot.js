@@ -182,8 +182,8 @@ Como podemos ajudar você hoje?
 📌 *Nossos Serviços:*
 ━━━━━━━━━━━━━━━━━━━━━
 
-🖥️ *1* - Desenvolvimento de Sites
-🤖 *2* - Chatbots & Automações
+🖥️ *1* - Desenvolvimento de Sites 
+🤖 *2* - Chatbots & Automações     
 🛅 *3* - Hospedagem & Infraestrutura
 
 ━━━━━━━━━━━━━━━━━━━━━
@@ -205,22 +205,23 @@ https://deepdevs-organization.github.io/deepdevs-org-contact/`;
       await typing();
 
       const respostaSites =
-        `🌐 *Desenvolvimento de Sites — DeepDevs*
+        `🌐 *Desenvolvimento de Sites — DeepDevs* 🌐
 
-*Termos e Valores:*
-• O custo de um site pode variar de acordo com o que o cliente deseja.
-• Em geral, os valores médios ficam entre *R$ 750 e R$ 2.000*.
+*Valores:*
+• De R$ 750 a R$ 2.000 
+
+- *O custo de um site pode variar de acordo com o que o cliente deseja*
 
 • O valor pode ser discutido e ajustado conforme o que você precisa:
 
-  - *Planos mais baixos:* Indicados para divulgações, apresentações e funcionalidade simples.
-  - *Planos mais altos:* Indicados para maior aproveitamento.
+- *Planos mais baixos:* Indicados para divulgações, apresentações e funcionalidade simples
+- *Planos mais altos:* Indicados para maior aproveitamento
 
 *O que está incluso:*
-✔️ Customização do cliente
-✔️ 100% compatível com celular e tablets
-✔️ Otimização
-✔️ Redes integradas (decisão do cliente)
+✅ Customização do cliente
+✅ 100% compatível com celular e tablets
+✅ Otimização
+✅ Redes integradas (decisão do cliente)
 
 ━━━━━━━━━━━━━━━━━━━━━
 Deseja falar com um membro da DeepDevs?
@@ -240,17 +241,18 @@ Deseja falar com um membro da DeepDevs?
       const respostaChatbots =
         `🤖 *Chatbots — DeepDevs*
 
-*Termos e Valores:*
-• O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência.
-• Os valores variam entre *R$ 350 e 550*:
+*Valores:*
+• De *R$ 350 e 550*:
 
-  - *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
+- O valor dos bots dependem da quantidade de mensagens, tamanho das mensagens e frequência
+
+- *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
 
 *O que está incluso:*
-✔️ Atendimento automático 24 horas por dia, 7 dias por semana
-✔️ Sem filas de espera para os seus clientes
-✔️ Economia de tempo da sua equipe
-✔️ Configuração estável e personalizada para o seu negócio
+✅ Atendimento automático 24 horas por dia, 7 dias por semana
+✅ Sem filas de espera para os seus clientes
+✅ Economia de tempo da sua equipe
+✅ Configuração estável e personalizada para o seu negócio
 
 ━━━━━━━━━━━━━━━━━━━━━
 O número utilizado pelos bots tem que ser fornecido pelo cliente!!
@@ -281,10 +283,10 @@ Deseja falar com um membro da DeepDevs?
   - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês*.
 
 *O que está incluso:*
-✔️ Monitoramento contínuo de estabilidade e alta disponibilidade
-✔️ Backups periódicos de segurança
-✔️ Suporte técnico especializado da equipe DeepDevs
-✔️ Certificados de segurança 
+✅ Monitoramento contínuo de estabilidade e alta disponibilidade
+✅ Backups periódicos de segurança
+✅ Suporte técnico especializado da equipe DeepDevs
+✅ Certificados de segurança 
 
 ━━━━━━━━━━━━━━━━━━━━━
 Domínio do site deve estar no nome do cliente
@@ -341,7 +343,7 @@ A *DeepDevs* agradece seu contato e estamos à disposição! Tenha um ótimo dia
       await typing();
 
       const respostaPadrao =
-        `Olá! Não consegui identificar a opção digitada. 🤔
+        `❌ Olá! Não consegui identificar a opção digitada ❌
 
 Por favor, escolha uma das opções abaixo digitando o número correspondente:
 

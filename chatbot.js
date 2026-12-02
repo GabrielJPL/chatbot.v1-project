@@ -182,11 +182,12 @@ Como podemos ajudar você hoje?
 📌 *Nossos Serviços:*
 ━━━━━━━━━━━━━━━━━━━━━
 
-🌐 *1* - Desenvolvimento de Sites
+🖥️ *1* - Desenvolvimento de Sites
 🤖 *2* - Chatbots & Automações
-☁️ *3* - Hospedagem & Infraestrutura
+🛅 *3* - Hospedagem & Infraestrutura
 
 ━━━━━━━━━━━━━━━━━━━━━
+
 👉 *Digite 1, 2 ou 3* para ver detalhes, termos e valores de cada serviço.
 
 🌐 *Acesse nosso site oficial:*
@@ -212,14 +213,14 @@ https://deepdevs-organization.github.io/deepdevs-org-contact/`;
 
 • O valor pode ser discutido e ajustado conforme o que você precisa:
 
-  - *Planos mais baixos:* Indicados para divulgações,apresentações e funcionalidade simples.
-  - *Planos mais altos:* Indicados para maior aproveitamento de um site.
+  - *Planos mais baixos:* Indicados para divulgações, apresentações e funcionalidade simples.
+  - *Planos mais altos:* Indicados para maior aproveitamento.
 
 *O que está incluso:*
-✅ Customização do cliente
-✅ 100% compatível com celular e tablets
-✅ Otimização
-✅ Redes integradas (decisão do cliente)
+✔️ Customização do cliente
+✔️ 100% compatível com celular e tablets
+✔️ Otimização
+✔️ Redes integradas (decisão do cliente)
 
 ━━━━━━━━━━━━━━━━━━━━━
 Deseja falar com um membro da DeepDevs?
@@ -246,13 +247,15 @@ Deseja falar com um membro da DeepDevs?
   - *Plano:* Bots no WhatsApp, respostas automáticas para dúvidas frequentes, respostas rápidas e mensagem customizada pelo cliente.
 
 *O que está incluso:*
-✅ Atendimento automático 24 horas por dia, 7 dias por semana
-✅ Sem filas de espera para os seus clientes
-✅ Economia de tempo da sua equipe
-✅ Configuração estável e personalizada para o seu negócio
+✔️ Atendimento automático 24 horas por dia, 7 dias por semana
+✔️ Sem filas de espera para os seus clientes
+✔️ Economia de tempo da sua equipe
+✔️ Configuração estável e personalizada para o seu negócio
+
 ━━━━━━━━━━━━━━━━━━━━━
 O número utilizado pelos bots tem que ser fornecido pelo cliente!!
 ━━━━━━━━━━━━━━━━━━━━━
+
 Deseja falar com um membro da DeepDevs?
 *(Responda com Sim ou Não)*`;
 
@@ -268,7 +271,7 @@ Deseja falar com um membro da DeepDevs?
       await typing();
 
       const respostaHospedagem =
-        `☁️ *Hospedagem & Infraestrutura — DeepDevs*
+        `🛅 *Hospedagem & Infraestrutura — DeepDevs*
 
 *Termos e Valores:*
 • Os custos de hospedagem variam conforme o consumo de tráfego, armazenamento e capacidade de processamento necessária.
@@ -278,13 +281,15 @@ Deseja falar com um membro da DeepDevs?
   - *Planos mais altos:* A partir de *R$ 120 a R$ 350+/mês*.
 
 *O que está incluso:*
-✅ Certificados de segurança 
-✅ Monitoramento contínuo de estabilidade e alta disponibilidade
-✅ Backups periódicos de segurança
-✅ Suporte técnico especializado da equipe DeepDevs
+✔️ Monitoramento contínuo de estabilidade e alta disponibilidade
+✔️ Backups periódicos de segurança
+✔️ Suporte técnico especializado da equipe DeepDevs
+✔️ Certificados de segurança 
+
 ━━━━━━━━━━━━━━━━━━━━━
 Domínio do site deve estar no nome do cliente
 ━━━━━━━━━━━━━━━━━━━━━
+
 Deseja falar com um membro da DeepDevs?
 *(Responda com Sim ou Não)*`;
 
@@ -300,7 +305,7 @@ Deseja falar com um membro da DeepDevs?
       await typing();
 
       const respostaSim =
-        `🚀 *Excelente!*
+        `💻 *Excelente!*
 
 Já registramos sua solicitação. Um membro da equipe *DeepDevs* entrará em contato diretamente por aqui em instantes para entender seu projeto, tirar dúvidas e alinhar uma proposta sob medida!
 
@@ -340,17 +345,15 @@ A *DeepDevs* agradece seu contato e estamos à disposição! Tenha um ótimo dia
 
 Por favor, escolha uma das opções abaixo digitando o número correspondente:
 
-🌐 *1* - Desenvolvimento de Sites
+🖥️ *1* - Desenvolvimento de Sites
 🤖 *2* - Chatbots & Automações
-☁️ *3* - Hospedagem & Infraestrutura
+🛅 *3* - Hospedagem & Infraestrutura
 
 Ou digite *menu* para ver a apresentação completa.`;
 
       await client.sendMessage(msg.from, respostaPadrao);
 
     }
-
-
   } catch (error) {
     console.error("❌ Erro no processamento da mensagem:", error);
   }
